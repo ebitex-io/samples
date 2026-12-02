@@ -42,6 +42,7 @@ jobs:
       northwind-coffee: ${{ steps.filter.outputs.northwind-coffee }}
       northwind-coffee-ssr: ${{ steps.filter.outputs.northwind-coffee-ssr }}
       northwind-coffee-mvc: ${{ steps.filter.outputs.northwind-coffee-mvc }}
+      starter-kit: ${{ steps.filter.outputs.starter-kit }}
       storefront: ${{ steps.filter.outputs.storefront }}
       unclassified: ${{ steps.unclassified-filter.outputs.unclassified }}
     steps:
@@ -63,6 +64,9 @@ jobs:
               - '.github/workflows/ci.yml'
             northwind-coffee-mvc:
               - 'samples/northwind-coffee-mvc/**'
+              - '.github/workflows/ci.yml'
+            starter-kit:
+              - 'samples/starter-kit/**'
               - '.github/workflows/ci.yml'
             storefront:
               - 'samples/storefront/**'
@@ -259,6 +263,32 @@ jobs:
           node-version: 22
           cache: npm
           cache-dependency-path: samples/storefront/package-lock.json
+
+      - run: npm ci
+
+      - run: npm run build
+
+      - run: npm test
+
+  # The starter kit sample: Vite, React and the starter kit's renderer, its own lockfile, run inside
+  # its own directory. It had no job until the storefront sample was added beside it. No delivery key,
+  # deliberately: a sample must build without credentials and show its "not configured yet" page, and
+  # `npm test` renders the demo from a captured Delivery API answer, so it needs no network either.
+  starter-kit:
+    needs: changes
+    if: needs.changes.outputs.starter-kit == 'true'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: samples/starter-kit
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: samples/starter-kit/package-lock.json
 
       - run: npm ci
 
