@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import "@ebitex/starter-kit-react/styles.css";
+@import "@ebitex/commerce-kit-react/styles.css";
+
+/* Tailwind only generates the classes it can see, and the kits' components live in node_modules. */
+@source "../node_modules/@ebitex/starter-kit-react/dist";
+@source "../node_modules/@ebitex/commerce-kit-react/dist";
+
+/*
+ * This site's own look is a change to the kits' tokens: redefine any `--ebitex-*` variable here, after the imports above. The storefront draws only with the starter kit's tokens
+ * (surface, ink, accent, line and the status colours), so one change here recolours the whole shop. This is a fictional pool hall's brand: one blue, white ink, a black dark theme.
+ */
+:root {
+  --ebitex-accent: #1f63b5;
+  --ebitex-accent-ink: #ffffff;
+}
+
+body {
+  background: var(--ebitex-surface);
+  color: var(--ebitex-ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}

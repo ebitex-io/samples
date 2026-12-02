@@ -1,0 +1,112 @@
+{
+  "kind": "presentation",
+  "nodeId": "00000000-0000-4000-8000-000000000001",
+  "path": "/shop/account",
+  "title": "account",
+  "titleSource": "name",
+  "classification": [
+    "00000000-0000-4000-8000-000000000002"
+  ],
+  "presentation": {
+    "settings": {
+      "theme": {
+        "key": "00000000-0000-4000-8000-000000000002",
+        "kind": "category",
+        "provider": "core",
+        "groupExternalId": "ebitex-theme",
+        "path": "ebitex-theme/default",
+        "value": "Default",
+        "resolved": true
+      }
+    },
+    "template": {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "externalId": "ebitex-shop-experience-template",
+      "version": 1
+    },
+    "component": {
+      "key": "00000000-0000-4000-8000-000000000004",
+      "contract": {
+        "id": "00000000-0000-4000-8000-000000000005",
+        "externalId": "ebitex-shop-experience",
+        "version": 1
+      },
+      "provider": "core",
+      "content": {
+        "sections": [
+          {
+            "settings": {
+              "width": {
+                "key": "00000000-0000-4000-8000-000000000006",
+                "kind": "category",
+                "provider": "core",
+                "groupExternalId": "ebitex-width",
+                "path": "ebitex-width/standard",
+                "value": "Standard",
+                "resolved": true
+              },
+              "show-entitlements": true
+            },
+            "template": {
+              "id": "00000000-0000-4000-8000-000000000007",
+              "externalId": "ebitex-order-history-template",
+              "version": 1
+            },
+            "component": {
+              "contract": {
+                "id": "00000000-0000-4000-8000-000000000008",
+                "externalId": "ebitex-order-history",
+                "version": 1
+              },
+              "content": {
+                "access": [],
+                "heading": "Your orders",
+                "empty-text": [
+                  {
+                    "kind": "markdown",
+                    "markdown": "You have not ordered anything with this email yet."
+                  }
+                ],
+                "continue-action": {
+                  "contract": {
+                    "id": "00000000-0000-4000-8000-000000000009",
+                    "externalId": "ebitex-action",
+                    "version": 1
+                  },
+                  "content": {
+                    "href": {
+                      "url": "/shop",
+                      "kind": "experience",
+                      "target": {
+                        "key": "00000000-0000-4000-8000-000000000010",
+                        "provider": "core"
+                      },
+                      "resolved": true
+                    },
+                    "label": "Continue shopping",
+                    "style": {
+                      "key": "00000000-0000-4000-8000-000000000011",
+                      "kind": "category",
+                      "provider": "core",
+                      "groupExternalId": "ebitex-action-style",
+                      "path": "ebitex-action-style/link",
+                      "value": "Link",
+                      "resolved": true
+                    }
+                  }
+                },
+                "signed-out-text": [
+                  {
+                    "kind": "markdown",
+                    "markdown": "Enter the email address you ordered with and we will send you a link. Following it shows your orders on this device."
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "meta-title": "Your orders"
+      }
+    }
+  }
+}
