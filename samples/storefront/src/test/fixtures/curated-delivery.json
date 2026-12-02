@@ -1,0 +1,65 @@
+{
+  "kind": "presentation",
+  "nodeId": "7c4e2e99-c3fe-4579-bc8f-13c09df95e53",
+  "path": "/shop/curated",
+  "title": "curated",
+  "titleSource": "name",
+  "classification": [
+    "f028b746-beaa-5be4-abb8-cb4b90b3cab8"
+  ],
+  "presentation": {
+    "settings": {
+      "theme": {
+        "key": "f028b746-beaa-5be4-abb8-cb4b90b3cab8",
+        "kind": "category",
+        "provider": "core",
+        "groupExternalId": "ebitex-theme",
+        "path": "ebitex-theme/default",
+        "value": "Default",
+        "resolved": true
+      }
+    },
+    "template": {
+      "id": "79031d31-d1a3-5aca-877c-f6cebeb664f8",
+      "externalId": "ebitex-shop-experience-template",
+      "version": 1
+    },
+    "component": {
+      "key": "a7eb4041-81d7-40f4-92f7-30787d124a22",
+      "contract": {
+        "id": "61c5f47b-802f-5414-a0c1-27671977a522",
+        "externalId": "ebitex-shop-experience",
+        "version": 1
+      },
+      "provider": "core",
+      "content": {
+        "sections": [
+          {
+            "settings": {
+              "columns": 3,
+              "page-size": 1,
+              "show-facets": true,
+              "show-search": true
+            },
+            "template": {
+              "id": "565a7f29-96e9-5b09-8c31-56b892bcddd0",
+              "externalId": "ebitex-product-stream-list-template",
+              "version": 1
+            },
+            "component": {
+              "contract": {
+                "id": "aac915cf-20fe-5a74-be82-251344fbafa1",
+                "externalId": "ebitex-product-stream-list",
+                "version": 1
+              },
+              "content": {
+                "heading": "Curated by the shop"
+              }
+            }
+          }
+        ],
+        "meta-title": "Curated"
+      }
+    }
+  }
+}

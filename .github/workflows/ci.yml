@@ -42,6 +42,7 @@ jobs:
       northwind-coffee: ${{ steps.filter.outputs.northwind-coffee }}
       northwind-coffee-ssr: ${{ steps.filter.outputs.northwind-coffee-ssr }}
       northwind-coffee-mvc: ${{ steps.filter.outputs.northwind-coffee-mvc }}
+      storefront: ${{ steps.filter.outputs.storefront }}
       unclassified: ${{ steps.unclassified-filter.outputs.unclassified }}
     steps:
       - uses: actions/checkout@v4
@@ -62,6 +63,9 @@ jobs:
               - '.github/workflows/ci.yml'
             northwind-coffee-mvc:
               - 'samples/northwind-coffee-mvc/**'
+              - '.github/workflows/ci.yml'
+            storefront:
+              - 'samples/storefront/**'
               - '.github/workflows/ci.yml'
 
       - uses: dorny/paths-filter@v3
@@ -235,3 +239,29 @@ jobs:
       # — fail with MSB1011, because the folder would then hold both a project and a solution. Naming
       # the test project here costs one path; the alternative costs every reader their first command.
       - run: dotnet test tests/NorthwindCoffee.Mvc.Tests --configuration Release
+
+  # The storefront sample: Vite, React and the two kits' renderers, its own lockfile, run inside its
+  # own directory. No delivery key, deliberately: a sample must build without credentials and show
+  # its "not configured yet" page. `npm test` renders pages from captured Delivery API answers and
+  # runs axe over them, so it needs no network either.
+  storefront:
+    needs: changes
+    if: needs.changes.outputs.storefront == 'true'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: samples/storefront
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: samples/storefront/package-lock.json
+
+      - run: npm ci
+
+      - run: npm run build
+
+      - run: npm test

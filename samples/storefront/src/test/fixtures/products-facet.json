@@ -1,0 +1,17 @@
+{
+  "field": "category",
+  "values": [
+    {
+      "value": "2fc2d7f5-02f9-5b33-9c2d-6bc72efe0788",
+      "path": "ebitex-product-category/featured",
+      "label": "Featured",
+      "count": 1
+    },
+    {
+      "value": "8dd0b60d-b893-503a-acce-84692c7b57fd",
+      "path": "ebitex-product-category/new",
+      "label": "New",
+      "count": 1
+    }
+  ]
+}

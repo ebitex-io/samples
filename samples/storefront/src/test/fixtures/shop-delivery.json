@@ -1,0 +1,211 @@
+{
+  "kind": "presentation",
+  "nodeId": "839de2b8-5657-520f-858b-6f98a8fa7f63",
+  "path": "/shop",
+  "title": "shop",
+  "titleSource": "name",
+  "classification": [
+    "f028b746-beaa-5be4-abb8-cb4b90b3cab8"
+  ],
+  "presentation": {
+    "settings": {
+      "theme": {
+        "key": "f028b746-beaa-5be4-abb8-cb4b90b3cab8",
+        "kind": "category",
+        "provider": "core",
+        "groupExternalId": "ebitex-theme",
+        "path": "ebitex-theme/default",
+        "value": "Default",
+        "resolved": true
+      }
+    },
+    "template": {
+      "id": "79031d31-d1a3-5aca-877c-f6cebeb664f8",
+      "externalId": "ebitex-shop-experience-template",
+      "version": 1
+    },
+    "component": {
+      "key": "16076614-2482-51d4-aee3-4700e8ed61ed",
+      "contract": {
+        "id": "61c5f47b-802f-5414-a0c1-27671977a522",
+        "externalId": "ebitex-shop-experience",
+        "version": 1
+      },
+      "provider": "core",
+      "content": {
+        "hero": {
+          "settings": {
+            "layout": {
+              "key": "b9ac08e2-5cb7-52c5-aadb-1325e311f5c1",
+              "kind": "category",
+              "provider": "core",
+              "groupExternalId": "ebitex-layout",
+              "path": "ebitex-layout/centered",
+              "value": "Centered",
+              "resolved": true
+            }
+          },
+          "template": {
+            "id": "9c9b93d4-0ffb-5031-b258-eb654ba88bd3",
+            "externalId": "ebitex-hero-template",
+            "version": 1
+          },
+          "component": {
+            "contract": {
+              "id": "fba66690-c785-5571-a002-6dfa81ac5943",
+              "externalId": "ebitex-hero",
+              "version": 1
+            },
+            "content": {
+              "lead": [
+                {
+                  "kind": "markdown",
+                  "markdown": "Everything in the store, with search and sorting."
+                }
+              ],
+              "heading": "Shop"
+            }
+          }
+        },
+        "sections": [
+          {
+            "settings": {
+              "width": {
+                "key": "27502888-f634-5a19-978e-f914deba6bb8",
+                "kind": "category",
+                "provider": "core",
+                "groupExternalId": "ebitex-width",
+                "path": "ebitex-width/narrow",
+                "value": "Narrow",
+                "resolved": true
+              }
+            },
+            "template": {
+              "id": "cbcb603d-8a41-59e7-8209-caa1123840b7",
+              "externalId": "ebitex-rich-text-template",
+              "version": 1
+            },
+            "component": {
+              "contract": {
+                "id": "78545c89-8b8c-54ca-8b76-e1bb8092c74d",
+                "externalId": "ebitex-rich-text",
+                "version": 1
+              },
+              "content": {
+                "body": [
+                  {
+                    "kind": "markdown",
+                    "markdown": "Choose a product to see its pictures, options and availability."
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "settings": {
+              "sort": {
+                "key": "3a265113-f63f-5320-819e-216eee716b30",
+                "kind": "category",
+                "provider": "core",
+                "groupExternalId": "ebitex-product-sort",
+                "path": "ebitex-product-sort/name",
+                "value": "By name",
+                "resolved": true
+              },
+              "width": {
+                "key": "d05df790-db08-5dab-9063-d1ed6ea2c943",
+                "kind": "category",
+                "provider": "core",
+                "groupExternalId": "ebitex-width",
+                "path": "ebitex-width/wide",
+                "value": "Wide",
+                "resolved": true
+              },
+              "columns": 3,
+              "page-size": 12,
+              "show-price": true,
+              "show-search": true,
+              "show-filters": true
+            },
+            "template": {
+              "id": "9ec49100-900d-5a23-b877-c3a8fef1b767",
+              "externalId": "ebitex-product-list-template",
+              "version": 1
+            },
+            "component": {
+              "contract": {
+                "id": "1d2b8b7d-38d7-50d8-be9a-1c161d77ebf4",
+                "externalId": "ebitex-product-list",
+                "version": 1
+              },
+              "content": {
+                "heading": "All products",
+                "empty-text": [
+                  {
+                    "kind": "markdown",
+                    "markdown": "There are no products to show yet. Add one in Commerce and it appears here."
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "settings": {},
+            "template": {
+              "id": "8c5e554e-bec1-5902-9a31-c5b5bd815236",
+              "externalId": "ebitex-product-card-template",
+              "version": 1
+            },
+            "component": {
+              "key": "2e97cb17-04a1-4764-b0b2-97dad693c59e",
+              "contract": {
+                "id": "61cfee08-ea84-5006-b595-e0dd115f912e",
+                "externalId": "ebitex-product-card",
+                "version": 1
+              },
+              "provider": "core",
+              "content": {
+                "product": {
+                  "key": "ash-break-cue",
+                  "contract": {
+                    "id": "c42b77e4-5fa2-45a8-9e1d-cdb4eb263519",
+                    "externalId": "ebitex-commerce-product",
+                    "version": 1
+                  },
+                  "provider": "ebitex-commerce",
+                  "content": {
+                    "name": "Ash Break Cue",
+                    "type": "cue",
+                    "attributes": {},
+                    "media": [],
+                    "variants": [
+                      {
+                        "sku": "ASH-1",
+                        "options": {},
+                        "price": {
+                          "amountMinor": 4500,
+                          "currency": "USD",
+                          "amount": "45.00",
+                          "taxIncluded": false,
+                          "compareAtMinor": null,
+                          "compareAt": null
+                        },
+                        "availability": "inStock"
+                      }
+                    ],
+                    "categories": [],
+                    "price-from": "45.00",
+                    "price-currency": "USD",
+                    "availability": "inStock"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "meta-title": "Shop",
+        "meta-description": "The products in our store."
+      }
+    }
+  }
+}

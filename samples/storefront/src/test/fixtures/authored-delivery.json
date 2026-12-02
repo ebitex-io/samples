@@ -1,0 +1,278 @@
+{
+  "kind": "presentation",
+  "nodeId": "47939876-ccb2-40b0-a50b-45443da6c316",
+  "path": "/shop/products/ash-break-cue",
+  "title": "ash-break-cue",
+  "titleSource": "name",
+  "classification": [
+    "f028b746-beaa-5be4-abb8-cb4b90b3cab8"
+  ],
+  "presentation": {
+    "settings": {
+      "theme": {
+        "key": "f028b746-beaa-5be4-abb8-cb4b90b3cab8",
+        "kind": "category",
+        "provider": "core",
+        "groupExternalId": "ebitex-theme",
+        "path": "ebitex-theme/default",
+        "value": "Default",
+        "resolved": true
+      }
+    },
+    "template": {
+      "id": "124ec034-19a3-5b1f-8187-d06f34648fe5",
+      "externalId": "ebitex-product-experience-template",
+      "version": 1
+    },
+    "component": {
+      "key": "95736654-7217-45a9-a4e5-34c693431d9d",
+      "contract": {
+        "id": "5622e11e-db26-5f56-afc3-c59e0a5a0316",
+        "externalId": "ebitex-product-experience",
+        "version": 1
+      },
+      "provider": "core",
+      "content": {
+        "hero": {
+          "settings": {
+            "aspect": {
+              "key": "ae312fb3-83d3-56e9-965f-427f11180eae",
+              "kind": "category",
+              "provider": "core",
+              "groupExternalId": "ebitex-aspect-ratio",
+              "path": "ebitex-aspect-ratio/square",
+              "value": "Square",
+              "resolved": true
+            },
+            "layout": {
+              "key": "9c2cb3bb-3e6f-5ac1-8ded-e4d08ca9f3ce",
+              "kind": "category",
+              "provider": "core",
+              "groupExternalId": "ebitex-layout",
+              "path": "ebitex-layout/split",
+              "value": "Split",
+              "resolved": true
+            },
+            "gallery": {
+              "key": "474ca1b0-4759-563b-b894-0b168b550735",
+              "kind": "category",
+              "provider": "core",
+              "groupExternalId": "ebitex-gallery-layout",
+              "path": "ebitex-gallery-layout/thumbnails-below",
+              "value": "Thumbnails below",
+              "resolved": true
+            }
+          },
+          "template": {
+            "id": "9c74bbc1-5d97-5122-bd69-8cc814ce6482",
+            "externalId": "ebitex-product-hero-template",
+            "version": 1
+          },
+          "component": {
+            "contract": {
+              "id": "f01251c2-265b-5e21-be25-760d65d22be2",
+              "externalId": "ebitex-product-hero",
+              "version": 1
+            },
+            "content": {
+              "content": [
+                {
+                  "settings": {
+                    "show-compare-at": true
+                  },
+                  "template": {
+                    "id": "dfa203dd-9b90-5383-9757-7c57f5c7ee0c",
+                    "externalId": "ebitex-product-price-template",
+                    "version": 1
+                  },
+                  "component": {
+                    "contract": {
+                      "id": "fc4e918f-5466-5337-adaa-8ebc53d9ba95",
+                      "externalId": "ebitex-product-price",
+                      "version": 1
+                    },
+                    "content": {}
+                  }
+                },
+                {
+                  "settings": {
+                    "style": {
+                      "key": "f2d781e3-dc21-5765-a3f7-794644d07c0a",
+                      "kind": "category",
+                      "provider": "core",
+                      "groupExternalId": "ebitex-option-style",
+                      "path": "ebitex-option-style/buttons",
+                      "value": "Buttons",
+                      "resolved": true
+                    },
+                    "show-unavailable": true
+                  },
+                  "template": {
+                    "id": "b9d19456-2bdf-5891-acf2-bd89d681476b",
+                    "externalId": "ebitex-variant-picker-template",
+                    "version": 1
+                  },
+                  "component": {
+                    "contract": {
+                      "id": "86019981-f9be-5f1a-a4be-dc8bd4d4baa4",
+                      "externalId": "ebitex-variant-picker",
+                      "version": 1
+                    },
+                    "content": {}
+                  }
+                },
+                {
+                  "settings": {
+                    "display": {
+                      "key": "2dbba3ba-ff92-5232-9e63-1255550f9033",
+                      "kind": "category",
+                      "provider": "core",
+                      "groupExternalId": "ebitex-stock-display",
+                      "path": "ebitex-stock-display/status",
+                      "value": "Status",
+                      "resolved": true
+                    }
+                  },
+                  "template": {
+                    "id": "0ed0fa32-8a42-5182-858e-df96ef08288c",
+                    "externalId": "ebitex-product-inventory-template",
+                    "version": 1
+                  },
+                  "component": {
+                    "contract": {
+                      "id": "7ca2458f-6643-5e3e-9cbc-309210311888",
+                      "externalId": "ebitex-product-inventory",
+                      "version": 1
+                    },
+                    "content": {}
+                  }
+                },
+                {
+                  "settings": {
+                    "style": {
+                      "key": "312011cf-1066-59a9-a87c-bf8e1c10918f",
+                      "kind": "category",
+                      "provider": "core",
+                      "groupExternalId": "ebitex-action-style",
+                      "path": "ebitex-action-style/primary",
+                      "value": "Primary",
+                      "resolved": true
+                    },
+                    "after-add": {
+                      "key": "8fecf87a-2cde-52a4-8664-5076537b5c8b",
+                      "kind": "category",
+                      "provider": "core",
+                      "groupExternalId": "ebitex-after-add",
+                      "path": "ebitex-after-add/open-cart",
+                      "value": "Open the cart",
+                      "resolved": true
+                    },
+                    "show-quantity": true
+                  },
+                  "template": {
+                    "id": "f20793af-4632-5262-94c3-fbee80a40fe3",
+                    "externalId": "ebitex-buy-button-template",
+                    "version": 1
+                  },
+                  "component": {
+                    "contract": {
+                      "id": "513684d5-0e19-5d4b-8030-86af93db2d2e",
+                      "externalId": "ebitex-buy-button",
+                      "version": 1
+                    },
+                    "content": {}
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "product": {
+          "key": "ash-break-cue",
+          "contract": {
+            "id": "c42b77e4-5fa2-45a8-9e1d-cdb4eb263519",
+            "externalId": "ebitex-commerce-product",
+            "version": 1
+          },
+          "provider": "ebitex-commerce",
+          "content": {
+            "name": "Ash Break Cue",
+            "type": "cue",
+            "attributes": {},
+            "media": [],
+            "variants": [
+              {
+                "sku": "ASH-1",
+                "options": {},
+                "price": {
+                  "amountMinor": 4500,
+                  "currency": "USD",
+                  "amount": "45.00",
+                  "taxIncluded": false,
+                  "compareAtMinor": null,
+                  "compareAt": null
+                },
+                "availability": "inStock"
+              }
+            ],
+            "categories": [],
+            "price-from": "45.00",
+            "price-currency": "USD",
+            "availability": "inStock"
+          }
+        },
+        "summary": "A stiff ash shaft for a hard, clean break. Built in our workshop and tested on our own tables.",
+        "sections": [
+          {
+            "settings": {
+              "width": {
+                "key": "68d4d6d1-71c0-58f1-865f-353f90c894ba",
+                "kind": "category",
+                "provider": "core",
+                "groupExternalId": "ebitex-width",
+                "path": "ebitex-width/standard",
+                "value": "Standard",
+                "resolved": true
+              },
+              "show-sku": true,
+              "attributes": {
+                "key": "d0274b90-3317-5270-8133-9e062fea2ab4",
+                "kind": "category",
+                "provider": "core",
+                "groupExternalId": "ebitex-attribute-display",
+                "path": "ebitex-attribute-display/table",
+                "value": "Table",
+                "resolved": true
+              }
+            },
+            "template": {
+              "id": "e52dfe36-c999-59b4-ac11-f941b4d65bf2",
+              "externalId": "ebitex-product-detail-template",
+              "version": 1
+            },
+            "component": {
+              "contract": {
+                "id": "55adbd30-d6cd-51a6-8893-8182c7772917",
+                "externalId": "ebitex-product-detail",
+                "version": 1
+              },
+              "content": {}
+            }
+          }
+        ],
+        "categories": [
+          {
+            "key": "2fc2d7f5-02f9-5b33-9c2d-6bc72efe0788",
+            "kind": "category",
+            "provider": "core",
+            "groupExternalId": "ebitex-product-category",
+            "path": "ebitex-product-category/featured",
+            "value": "Featured",
+            "resolved": true
+          }
+        ],
+        "meta-title": "Ash Break Cue"
+      }
+    }
+  }
+}
